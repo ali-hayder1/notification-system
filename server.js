@@ -1,9 +1,11 @@
 require("dotenv").config();
 const express = require("express");
+const cors = require("cors");
 const { Pool } = require("pg");
 
 const app = express();
-const PORT = 3000;
+app.use(cors());
+const PORT = 3001;
 
 // ── Database Connection ──────────────────────────────
 const pool = new Pool({
